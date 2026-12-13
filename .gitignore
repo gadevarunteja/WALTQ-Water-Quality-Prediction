@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Secrets and environment files
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Personal documents and certificates
+Certificate*.pdf
+Major_Project_WaterQualityPrediction.docx
+
+# Original PPT template
+VOIS_Major_Project_PPT_Submission_Template.pptx
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+# PowerPoint files
+*.pptx
+
+# Certificate image
+assets/project_images/certificate.png
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
